@@ -1,0 +1,5 @@
+{
+  "name": "CLARiFY-AI: Early Warning System",
+  "description": "A clinician-focused Early Warning System (EWS) designed for Indian healthcare settings. It uses Gemini AI to process patient vitals and clinical notes to predict deterioration risk 6-24 hours in advance with explainable insights.",
+  "requestFramePermissions": []
+}
